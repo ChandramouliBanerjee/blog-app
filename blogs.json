@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "How to Learn JavaScript",
+    "description": "Beginner’s guide to understanding JavaScript.",
+    "thumbnail": "https://via.placeholder.com/300x150?text=JS",
+    "content": "JavaScript is one of the most popular programming languages in the world. It is widely used for web development to create interactive websites. Beginners should start by understanding variables, data types, loops, and functions. Practice by building small projects such as a calculator, to-do app, or simple games. As you progress, learn DOM manipulation, event handling, and eventually ES6+ features like arrow functions, promises, and modules. Consistent practice and building projects are key to mastering JavaScript.",
+    "category": "Programming",
+    "tags": ["JavaScript", "Frontend", "Basics"]
+  },
+  {
+    "id": 2,
+    "title": "Mastering CSS Flexbox",
+    "description": "Learn how to build responsive layouts using CSS Flexbox.",
+    "thumbnail": "https://via.placeholder.com/300x150?text=CSS",
+    "content": "Flexbox is a powerful CSS layout module that makes designing responsive layouts easier. You can align items, distribute space, and create complex layouts without using floats or positioning. Beginners should start with understanding main-axis and cross-axis, flex containers and items, and properties like justify-content, align-items, and flex-wrap. Practice by creating card layouts, navigation bars, and responsive grids. Mastering Flexbox simplifies web design and improves user experience.",
+    "category": "Design",
+    "tags": ["CSS", "Flexbox", "Responsive"]
+  },
+  {
+    "id": 3,
+    "title": "Getting Started with Python",
+    "description": "Python basics for beginners.",
+    "thumbnail": "https://via.placeholder.com/300x150?text=Python",
+    "content": "Python is a versatile programming language that is easy to learn and widely used in web development, data science, AI, and automation. Beginners should start with variables, loops, functions, and working with data types. Try building small projects like calculators, to-do apps, or simple games. Learning libraries like pandas, numpy, and matplotlib will help you explore data analysis. Python’s readability and simplicity make it a perfect first programming language.",
+    "category": "Programming",
+    "tags": ["Python", "Backend", "Basics"]
+  },
+  {
+    "id": 4,
+    "title": "UI Design Principles",
+    "description": "Important principles for designing user-friendly interfaces.",
+    "thumbnail": "https://via.placeholder.com/300x150?text=UI",
+    "content": "Good UI design improves the user experience significantly. Key principles include consistency, clarity, visual hierarchy, and accessibility. Use appropriate colors, readable typography, and sufficient spacing. Design for mobile and desktop to ensure responsiveness. Prototyping and user testing are crucial to validate your design decisions. Understanding user behavior and psychology helps create intuitive interfaces.",
+    "category": "Design",
+    "tags": ["UI", "UX", "Design"]
+  },
+  {
+    "id": 5,
+    "title": "React Basics",
+    "description": "Learn how to build dynamic web apps using React.",
+    "thumbnail": "https://via.placeholder.com/300x150?text=React",
+    "content": "React is a popular JavaScript library for building interactive user interfaces. Start by learning components, props, and state. Create small projects like a to-do app or weather app to practice. Learn about event handling, conditional rendering, and component lifecycle. As you advance, explore hooks, context API, and routing. React’s component-based architecture makes web applications more maintainable and scalable.",
+    "category": "Programming",
+    "tags": ["React", "Frontend", "JavaScript"]
+  }
+]
